@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Exercise1/RideFare.csproj" Id="309e8d39-926d-4bdb-bc05-6321e7a3b878" />
+  <Project Path="RideFare.Tests/RideFare.Tests.csproj" Id="4fbfd0be-a780-4c58-bdc3-77fd05cd30be" />
+</Solution>
